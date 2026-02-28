@@ -1,0 +1,6 @@
+ID;productId;productName;quantityPerUnit;unitPrice;unitsInStock;unitsOnOrder;reorderLevel;discontinued;supplier_ID;category_ID
+d11c934b-4e12-465c-84e4-e7c6af143ca8;1;Chai;10 boxes x 20 bags;18.0000;39;0;10;false;d11c934b-4e12-465c-84e4-e7c6af143ca8;d11c934b-4e12-465c-84e4-e7c6af143ca8
+a02ce74d-cc2b-4732-918c-27abf333353f;2;Chang;24 - 12 oz bottles;19.0000;17;40;25;false;a02ce74d-cc2b-4732-918c-27abf333353f;d11c934b-4e12-465c-84e4-e7c6af143ca8
+a6d9eb3d-a5d0-4692-baa2-a761b8e6ed4b;3;Aniseed Syrup;12 - 550 ml bottles;10.0000;13;70;25;false;a6d9eb3d-a5d0-4692-baa2-a761b8e6ed4b;a02ce74d-cc2b-4732-918c-27abf333353f
+5276549e-ece2-4094-99cb-a30d7f35ca6d;4;Chef Anton's Gumbo Mix;36 boxes;19.0000;0;0;0;true;5276549e-ece2-4094-99cb-a30d7f35ca6d;a6d9eb3d-a5d0-4692-baa2-a761b8e6ed4b
+e384a569-2a46-4ec1-9ce8-fd5de2a47e27;5;Grandma's Boysenberry Spread;12 - 8 oz jars;25.0000;120;0;25;false;e384a569-2a46-4ec1-9ce8-fd5de2a47e27;5276549e-ece2-4094-99cb-a30d7f35ca6d

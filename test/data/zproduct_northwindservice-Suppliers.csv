@@ -1,0 +1,6 @@
+ID;supplierId;companyName;contactName;contactTitle;address;city;region;postalCode;country;phone
+d11c934b-4e12-465c-84e4-e7c6af143ca8;1;Exotic Liquids;Charlotte Cooper;Purchasing Manager;49 Gilbert St.;London;;EC1 4SD;UK;123-456-7890
+a02ce74d-cc2b-4732-918c-27abf333353f;2;New Orleans Cajun Delights;Yvonne B. McCoy;Owner;4th and Cedar St.;New Orleans;LA;70112;USA;987-654-3210
+a6d9eb3d-a5d0-4692-baa2-a761b8e6ed4b;3;Grandma's Favorite;Alice Smith;Owner;123 Main St.;Springfield;IL;62701;USA;555-123-4567
+5276549e-ece2-4094-99cb-a30d7f35ca6d;4;Specialty Biscuits;John Doe;Sales Manager;456 Biscuit Rd.;Biscuit Town;NY;10001;USA;555-987-6543
+e384a569-2a46-4ec1-9ce8-fd5de2a47e27;5;Cocoa Delights;Mary Johnson;Sales Director;789 Chocolate Ave.;Chocolate City;CA;90210;USA;555-555-5555
